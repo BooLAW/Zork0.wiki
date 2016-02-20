@@ -3,8 +3,7 @@
 Your dream since you were a child was to go across the worldwith your handmade sailorship and it finally became true and one week ago you finally sailed, but 3 days after it a tropical storm and the ship wrecked, here is where the story begins, you sinked on the south-east of what seems to be on an island with just a compass and a knife, the first things u see are a building that seem to be a lighthouse on your right, a mountain up of a cliffand a road on your left, you are thirsty and hungry so you will have to survive and try to turn in this lighthouse in order to be seen by any ship, but careful this jungle has some secrets in there.The isle was a guide point in the middle of the atlantic sea to guide the ships with their light and provide the ships with food and fesh water, but the  are no signals of life.
 The main goal of the game is to survive and achieve the goal of turning on the light in order to scape the isle.
 
-Map:!["C:\Users\Usuario\Desktop\Downloads\NuevoDocumento 3.jpg"]("C:\Users\Usuario\Desktop\Downloads\NuevoDocumento 3.jpg")
-
+Map:
  
 
 
