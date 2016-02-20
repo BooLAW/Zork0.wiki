@@ -4,7 +4,7 @@ Your dream since you were a child was to go across the worldwith your handmade s
 The main goal of the game is to survive and achieve the goal of turning on the light in order to scape the isle.
 
 Map:
- ![](https://drive.google.com/open?id=0BwqDnTNFIlfXT01KRDV2MG8xNVk)
+ ![](https://drive.google.com/drive/folders/0BwqDnTNFIlfXbTR1clNWV25wY0E)
 
 
 ## Items and NPCs:
