@@ -44,7 +44,7 @@ Food will keep you alive and you can colect it on the food fields
 *## Water
 The water will keep you alive and you will be able to fill your canteen in the waterfall
 
-![](https://www.google.es/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjhk8uXpozLAhVC6RoKHSYXB3gQjRwIBw&url=https%3A%2F%2Fwww.vectorstock.com%2Froyalty-free-vector%2Fwater-tap-clip-art-cartoon-vector-1554144&bvm=bv.114733917,d.d2s&psig=AFQjCNHO9mi83XbKd-wDDxUq_sl7VmuS5A&ust=1456262357560016)
+![](https://cdn.vectorstock.com/i/composite/41,44/water-tap-clip-art-cartoon-vector-1554144.jpg)
 
 
 
