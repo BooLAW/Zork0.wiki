@@ -4,6 +4,6 @@ The bests are wild creature that walk around the isle during the night and sleep
 
 ## Dogs
 
-If you feed them they will be your best allies and will help by going to take food  
+If you feed them they will be your best allies and will help by going to take food, you will find them in the forest  
 
 ![](http://previews.123rf.com/images/izakowski/izakowski1106/izakowski110600049/9703584-cartoon-illustration-of-two-dogs-playing-with-bone-Stock-Vector.jpg)
